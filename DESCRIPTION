@@ -1,0 +1,19 @@
+Package: DistCont
+Type: Package
+Title: Continuous Distribution Functions For Normal and Exponential  (Manual Implementation)
+Version: 0.1.0
+Author: c(
+    person(
+      "Group 6", "Statistical Computing",
+      email = "23611114@students.uii.ac.id",
+      role = c("aut", "cre")
+    )
+  )
+Maintainer: The package maintainer <23611114@students.uii.ac.id>
+Description: Manual implementation of continuous distribution functions (Normal and Exponential) including PDF, CDF, and random number generation.
+License: Statistics UII
+Encoding: UTF-8
+LazyData: true
+Imports : 
+    stats
+RoxygenNote: 7.3.2
