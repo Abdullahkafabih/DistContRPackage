@@ -1,19 +1,31 @@
 Package: DistCont
 Type: Package
-Title: Continuous Distribution Functions For Normal and Exponential  (Manual Implementation)
+Title: Manual Implementation of Normal and Exponential Distribution Functions
 Version: 0.1.0
-Author: c(
-    person(
-      "Group 6", "Statistical Computing",
-      email = "23611114@students.uii.ac.id",
-      role = c("aut", "cre")
-    )
-  )
-Maintainer: The package maintainer <23611114@students.uii.ac.id>
-Description: Manual implementation of continuous distribution functions (Normal and Exponential) including PDF, CDF, and random number generation.
-License: Statistics UII
+Author: Group 6 Statistical Computing [aut, cre]
+Maintainer: Group 6 <23611114@students.uii.ac.id>
+Description: 
+  This package provides manual implementations of core functions related to 
+  continuous probability distributions, specifically the Normal and Exponential 
+  distributions. It includes functions to compute probability density functions (PDF), 
+  cumulative distribution functions (CDF), and to generate random values based on 
+  these distributions. Additionally, it offers tools to visualize the PDF and CDF 
+  curves and to test statistical properties like normality and memorylessness. 
+  these availabdevtle functions
+    - dnorm_manual(): Manually compute the PDF of the Normal distribution.
+    - pnorm_manual(): Manually compute the CDF of the Normal distribution.
+    - rnorm_manual(): Manually generate random values from the Normal distribution.
+    - dexp_manual(): Manually compute the PDF of the Exponential distribution.
+    - pexp_manual(): Manually compute the CDF of the Exponential distribution.
+    - rexp_manual(): Manually generate random values from the Exponential distribution.
+    - plot_pdf(): Plot the PDF curve for Normal or Exponential distributions.
+    - plot_cdf(): Plot the CDF curve for Normal or Exponential distributions.
+    - normality_test(): Perform a normality test using graphical and statistical methods.
+    - memoryless_property(): Demonstrate the memoryless property of the Exponential distribution.
+License: CC BY-NC-SA 4.0
 Encoding: UTF-8
 LazyData: true
-Imports : 
-    stats
+Imports: 
+    stats,
+    nortest
 RoxygenNote: 7.3.2

@@ -5,7 +5,7 @@ ls("package:DistCont")
 
 # PDF nilai tunggal
 dnorm_manual(0)
-
+dnorm(0)
 
 # PDF beberapa nilai
 dnorm_manual(c(-2, -1, 0, 1, 2))
@@ -30,7 +30,7 @@ rnorm_manual(10)
 
 # Generate 1000 angka dengan mean 10 dan sd 3
 sim_normal <- rnorm_manual(1000, mean = 10, sd = 3)
-
+sim_normal
 # Visualisasi
 hist(sim_normal, breaks = 30, prob = TRUE, main = "Simulasi Distribusi Normal",
      xlab = "Nilai", col = "lightblue")
